@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Assignment</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; }
+
+    /* Header */
+    header {
+      background-color: #FF6F6F;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 40px;
+      font-weight: bold;
+    }
+    nav ul li { cursor: pointer; }
+    header img { height: 25px; width: 30px; }
+
+    /* Hero Section (Top Partition) */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      height: calc(100vh - 60px); /* full screen minus header */
+      background: linear-gradient(to right, #fff8d9, #ffe0e0);
+    }
+    .hero-left {
+      padding: 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .hero-left h1 { font-size: 48px; margin-bottom: 20px; letter-spacing: 2px; }
+    .hero-left p { line-height: 1.6; margin-bottom: 25px; max-width: 480px; }
+    .hero-left button {
+      background-color: #FF6F6F;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      cursor: pointer;
+    }
+    .hero-right img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Section 2 (Bottom Partition) */
+    .section2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      padding: 80px;
+      background: linear-gradient(135deg, #fff1a8, #ffd6e0, #ffcaef);
+      align-items: center;
+    }
+    .image-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 200px 200px;
+      gap: 16px;
+    }
+    .image-grid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .img-top { grid-column: 1; grid-row: 1; }
+    .img-bottom { grid-column: 1; grid-row: 2; }
+    .img-tall { grid-column: 2; grid-row: 1 / span 2; }
+
+    /* Card */
+    .card {
+      background-color: #FF6F6F;
+      padding: 40px;
+      border-radius: 8px;
+      color: black;
+    }
+    .card h6 { font-size: 12px; margin-bottom: 10px; letter-spacing: 2px; }
+    .card h1 { font-size: 28px; margin-bottom: 15px; letter-spacing: 2px; }
+    .card h5 {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 16px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        height: auto;
+      }
+      .section2 {
+        grid-template-columns: 1fr;
+        padding: 40px;
+        text-align: center;
+      }
+      .image-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 150px 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <ul>
+        <li>Home</li>
+        <li>Order</li>
+        <li>Food</li>
+        <li>Restaurant</li>
+        <li>Testimonials</li>
+        <li>Contact Us</li>
+      </ul>
+    </nav>
+    <img src="menu-bar.png" alt="Menu">
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-left">
+      <h1>LOREM IPSUM</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id est vitae dolor rhoncus tristique. 
+         Maecenas metus quam, rhoncus euismod lorem in, sollicitudin viverra eros. Donec dictum luctus quam ut tristique.</p>
+      <button>Click Me</button>
+    </div>
+    <div class="hero-right">
+      <img src="burger.jpg.png" alt="Burger">
+    </div>
+  </section>
+
+  <!-- Section 2 -->
+  <section class="section2">
+    <div class="image-grid">
+      <img class="img-top" src="stage.jpg.png" alt="Stage">
+      <img class="img-bottom" src="chairs.png" alt="Chairs">
+      <img class="img-tall" src="Food1.jpg.png" alt="Food Tall">
+    </div>
+    <div class="card">
+      <h6>LOREM IPSUM</h6>
+      <h1>LOREM IPSUM SET ADEMIR</h1>
+      <h5>Click <img src="arrow.png" height="15" width="15"></h5>
+    </div>
+  </section>
+
+</body>
+</html>

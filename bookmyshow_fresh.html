@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BookMyShow Clone</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    /* Top Navbar */
+    .top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+      background-color: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .logo-search {
+      display: flex;
+      align-items: center;
+      flex: 1;
+    }
+
+    .logo-search img {
+      height: 40px;
+      margin-right: 20px;
+    }
+
+    .search-bar {
+      flex: 1;
+      position: relative;
+    }
+
+    .search-bar input {
+      width: 100%;
+      padding: 10px 15px 10px 35px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .search-bar::before {
+      content: "🔍";
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 16px;
+      color: #888;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .location {
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .signin-btn {
+      background-color: #f84464;
+      color: white;
+      padding: 6px 15px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .menu-icon {
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      background-color: #f1f1f1;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+      font-size: 14px;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .bottom-nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    /* Slider Section */
+    .slider {
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+      margin-top: 10px;
+    }
+
+    .slides {
+      display: flex;
+      width: 300%;
+      animation: slide 15s infinite;
+    }
+
+    .slides img {
+      width: 100%;
+    }
+
+    @keyframes slide {
+      0% { margin-left: 0%; }
+      33% { margin-left: -100%; }
+      66% { margin-left: -200%; }
+      100% { margin-left: 0%; }
+    }
+
+    /* Banner */
+    .banner {
+      width: 100%;
+      height: 300px;
+      background: url('https://assets-in.bmscdn.com/promotions/cms/creatives/1717736906151_web.jpg') no-repeat center center/cover;
+      margin-top: 10px;
+    }
+
+    /* Movie Cards */
+    h3 {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .parent {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .child {
+      background-color: white;
+      padding: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      width: 300px;
+      text-align: center;
+      transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .child:hover {
+      transform: scale(1.05);
+      background-color: #e9ecef;
+    }
+
+    .child img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <div class="top-nav">
+    <div class="logo-search">
+      <img src="https://in.bmscdn.com/webin/common/icons/logo.svg" alt="logo" />
+      <div class="search-bar">
+        <input type="text" placeholder="Search for Movies, Events, Plays, Sports and Activities" />
+      </div>
+    </div>
+    <div class="nav-actions">
+      <div class="location">Bengaluru ⌄</div>
+      <button class="signin-btn">Sign in</button>
+      <div class="menu-icon">☰</div>
+    </div>
+  </div>
+
+  <!-- Bottom Navigation -->
+  <div class="bottom-nav">
+    <a href="#">Movies</a>
+    <a href="#">Stream</a>
+    <a href="#">Events</a>
+    <a href="#">Plays</a>
+    <a href="#">Sports</a>
+    <a href="#">Activities</a>
+    <a href="#">ListYourShow</a>
+    <a href="#">Corporates</a>
+    <a href="#">Offers</a>
+    <a href="#">Gift Cards</a>
+  </div>
+
+  <!-- Slider Section -->
+  <div class="slider">
+    <div class="slides">
+      <img src="https://assets-in.bmscdn.com/nmcms/desktop/media-desktop-armaan-malik-live-in-bengaluru--2025-4-28-t-18-22-13.jpg" height="400"  width="300" alt="Slide 1">
+      <img src="https://assets-in.bmscdn.com/discovery-catalog/events/et00359788-xbumefzabs-landscape.jpg" height="400" width="300"alt="Slide 2">
+      <img src="https://storage.googleapis.com/loudest-news-photo/news-photo/18134.Untitled-design-(4).jpg" height="400" width="300" alt="Slide 3">
+    </div>
+  </div>
+
+  <!-- Banner Section -->
+  <div class="banner"></div>
+
+  <!-- Movie Section -->
+  <h3>Recommended Movies</h3>
+  <div class="parent">
+    <div class="child">
+      <img src="https://images.plex.tv/photo?size=large-1280&scale=1&url=https:%2F%2Fmetadata-static.plex.tv%2F5%2Fgracenote%2F59d3379f765dc8311a765430f9a21efd.jpg">
+      <h3>AMARAN</h3>
+      <p>Action/Adventure/Romance/Army</p>
+    </div>
+    <div class="child">
+      <img src="https://m.media-amazon.com/images/I/81qv3rCbPwL.jpg">
+      <h3>STRANGER THINGS</h3>
+      <p>Horror/Thriller/Adventures/Fiction</p>
+    </div>
+    <div class="child">
+      <img src="https://i.pinimg.com/736x/5a/8b/c2/5a8bc2c2c7159237b25521ec126246a4.jpg">
+      <h3>SQUAD GAMES</h3>
+      <p>Games/Thriller/Adventures/Fiction</p>
+    </div>
+    <div class="child">
+      <img src="https://images.squarespace-cdn.com/content/v1/59232e19579fb3fa44a693c2/1589212826160-UM9PEPGOS3OJPR0FJ81X/SKOyqL1qFLIhbK6ho2lB-696x975.jpg">
+      <h3>MONEY HEIST</h3>
+      <p>Robbery/Thriller/Adventures/Fiction</p>
+    </div>
+  </div>
+<div>
+    <img src="https://www.ubuy.co.in/product/48PLCDMHA-the-avengers-movie-poster-captain-america-iron-man-hulk-11-x-17-inches?srsltid=AfmBOoo8-LO7gpqWA0xYJyGQsUTqt3F2FfI8B5TeoyNmTyPuCbLDQFlH">
+      <h3>AVENGERS</h3>
+      <p>Action/Adventure/Fiction</p>
+    </div>
+    <div class="child">
+      <img src="https://m.media-amazon.com/images/I/718OJKgQOcL.jpg">
+      <h3>Harry Potter</h3>
+      <p>Horror/Thriller/Adventures/Fiction</p>
+    </div>
+    <div class="child">
+      <img src="https://i.pinimg.com/736x/5a/8b/c2/5a8bc2c2c7159237b25521ec126246a4.jpg">
+      <h3>SQUAD GAMES</h3>
+      <p>Games/Thriller/Adventures/Fiction</p>
+    </div>
+    <div class="child">
+      <img src="https://images.squarespace-cdn.com/content/v1/59232e19579fb3fa44a693c2/1589212826160-UM9PEPGOS3OJPR0FJ81X/SKOyqL1qFLIhbK6ho2lB-696x975.jpg">
+      <h3>MONEY HEIST</h3>
+      <p>Robbery/Thriller/Adventures/Fiction</p>  
+</div>
+</body>
+</html>

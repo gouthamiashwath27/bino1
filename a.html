@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BookMyShow</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500&display=swap');
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Rubik", sans-serif;
+    }
+
+    body {
+      
+      background-color: #f9f9f9;
+    }
+
+    .nav_bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      color: black;
+      padding: 10px 30px;
+    }
+
+    .left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .left img {
+      width: 120px;
+    }
+
+    .left input {
+      padding: 6px 12px;
+      border: none;
+      border-radius: 4px;
+      width: 500px;
+      border: 1px solid black;
+    }
+
+    .right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .right h4 {
+      margin: 0;
+    }
+
+    .right button {
+      padding: 6px 14px;
+      border: none;
+      border-radius: 4px;
+      background-color: rgb(244, 69, 98);
+      color: white;
+      cursor: pointer;
+    }
+
+    .right i {
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    .sec-nav {
+      display: flex;
+      justify-content: space-between;
+      background-color: whitesmoke;
+      color: black;
+      padding: 10px 30px;
+    }
+
+    .sec-nav .s-left,
+    .sec-nav .s-right {
+      display: flex;
+      gap: 20px;
+    }
+
+    .sec-nav p {
+      cursor: pointer;
+    }
+
+    .sec-nav p:hover {
+      color: rgb(245, 70, 99);
+      font-weight: bold;
+    }
+
+    /* SLIDER STYLES */
+    .slider {
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+      margin-top: 20px;
+    }
+
+    .slides {
+      display: flex;
+      width: 300%;
+      animation: slide 15s finite;
+    }
+
+    .slides img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    @keyframes slide {
+  0% { transform: translateX(0%); }
+  27% { transform: translateX(0%); }
+  33% { transform: translateX(-100%); }
+  60% { transform: translateX(-100%); }
+  66% { transform: translateX(-200%); }
+  93% { transform: translateX(-200%); }
+  100% { transform: translateX(0%); }
+}
+
+
+    .section-title {
+      font-size: 26px;
+      margin: 30px 30px 10px;
+      color: #111;
+    }
+
+    .container .card {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      padding: 20px 0;
+    }
+
+    .card-item {
+      width: 200px;
+      text-align: center;
+      font-weight: 600;
+      color: #111;
+    }
+
+    .card-item img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .card-item img:hover {
+      transform: scale(1.05);
+    }
+
+    .card-item p {
+      margin-top: 10px;
+      font-size: 16px;
+    }
+
+    .banner img {
+      width: 100%;
+      height: 100px;
+      display: block;
+    }
+
+    .Premier {
+      background-color: rgb(105, 100, 100);
+      padding: 30px 0;
+      color: white;
+    }
+
+    .Premier .card {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .footer {
+      background-color: rgb(227, 218, 218);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .footer img {
+      width: 160px;
+      margin-bottom: 20px;
+    }
+
+    .footer .icon {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      font-size: 24px;
+    }
+
+    .footer .icon i {
+      color: #333;
+      cursor: pointer;
+      transition: color 0.3s;
+    }
+
+    .footer .icon i:hover {
+      color: rgb(244, 69, 98);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav_bar">
+    <div class="left">
+      <img src="bookmy.png" alt="Logo" />
+      <input type="text" placeholder="Search for movies, plays" />
+    </div>
+    <div class="right">
+      <h4>Bengaluru</h4>
+      <button>Sign In</button>
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+
+  <nav class="sec-nav">
+    <div class="s-left">
+      <p>Movies</p>
+      <p>Stream</p>
+      <p>Events</p>
+      <p>Plays</p>
+      <p>Sports</p>
+      <p>Activities</p>
+      <p>Buzz</p>
+    </div>
+    <div class="s-right">
+      <p>ListYourShow</p>
+      <p>Corporates</p>
+      <p>Offers</p>
+      <p>Gift Cards</p>
+    </div>
+  </nav>
+
+  <!-- SLIDER -->
+  <div class="slider">
+    <div class="slides">
+      <img src="https://assets-in.bmscdn.com/nmcms/desktop/media-desktop-armaan-malik-live-in-bengaluru--2025-4-28-t-18-22-13.jpg" alt="Slide 1">
+      <img src="https://img.freepik.com/premium-photo/live-music-concert-banner-template-social-media-post-flyer-web-banner_776674-919854.jpg" alt="Slide 2">
+      <img src="https://storage.googleapis.com/loudest-news-photo/news-photo/18134.Untitled-design-(4).jpg" alt="Slide 3">
+    </div>
+  </div>
+
+  <div class="container">
+    <h2 class="section-title">Recommended Movies</h2>
+    <div class="card">
+      <div class="card-item"><img src="Devmanus.jpg"/><p>Devmanus</p></div>
+      <div class="card-item"><img src="https://m.media-amazon.com/images/I/718OJKgQOcL.jpg"/><p>Harry Potter</p></div>
+      <div class="card-item"><img src="Red.jpg"/><p>Red Roleys</p></div>
+      <div class="card-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYKgnIem_wTOJiFsWKT_wZ8XNTTgNQ7ykc4w&s"/><p>Stranger Things</p></div>
+      <div class="card-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI-zun76RFSuqIV5Ls9ZN76v7yZtk-qsrVCQ&s"/><p>House of the Dragon</p></div>
+    </div>
+  </div>
+
+  <div class="banner">
+    <img src="bb.png" alt="Live Events" />
+  </div>
+
+  <div class="container">
+    <h2 class="section-title">The Best Of Live Events</h2>
+    <div class="card">
+      <div class="card-item"><img src="https://img.freepik.com/premium-psd/live-singing-music-event-banner-template-design-psd_394216-21.jpg" height="200" width="300" /></div>
+      <div class="card-item"><img src="https://img.pikbest.com/origin/09/35/91/53tpIkbEsTAu5.jpg!w700wp" /></div>
+      <div class="card-item"><img src="https://storage.googleapis.com/ticket9-prod.appspot.com/images/1709531028880/maestro%20ilaiyaraaja%20-%20live%20in%20concert/maestro%20ilaiyaraaja%20-%20live%20in%20concert_bannerimage_image_1.jpg" height="200" width="300" /></div>
+      <div class="card-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3qCl2xWnZxwFHjv7fjS19EevQvO77nfhxKw&s" height="200" width="300" /></div>
+      <div class="card-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlC82Gwax3FIjOc7Os1Zcg77PI4IXS43j8lg&s" /></div>
+    </div>
+  </div>
+
+  <div class="Premier">
+    <h2 class="section-title"><i class="fa-regular fa-circle-play"></i> Premieres</h2>
+    <div class="card">
+      <div class="card-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxhJSGTdoPhL-4gG5ilh-oKqfswHJ54T4u5Jp2bg-iVtNz626YtfzSLMi3EAR8MD2wa5E&usqp=CAU" /><p>Auction</p></div>
+      <div class="card-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL-Fux1ROphvVC2BBgTI_CU5_0fzBN78GZXkHK7yEvc3TiapbFDL7X8TgaDZceCrrQrgo&usqp=CAU" /><p>Misericordia</p></div>
+      <div class="card-item"><img src="https://i.pinimg.com/736x/6e/90/90/6e909026637faec140123e244892d002.jpg" /><p>Devmanus</p></div>
+      <div class="card-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2eXL2g9_3f2gZI7dqnqhUKon158n6rnaxDGsZttBFhwiHfUdYo2g8TZEitE68_klym7U&usqp=CAU" /><p>When The Light Breaks</p></div>
+      <div class="card-item"><img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/action-movie-poster-template-design-0f5fff6262fdefb855e3a9a3f0fdd361_screen.jpg?ts=1700270983" /><p>Red Lorry Film Festival</p></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <img src="logo.png" alt="Logo" />
+    <div class="icon">
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-x-twitter"></i>
+      <i class="fa-brands fa-youtube"></i>
+    </div>
+  </div>
+</body>
+</html>

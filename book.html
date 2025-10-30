@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>BookMyShow Style</title>
+	<style>
+		body {
+			margin: 0;
+			font-family: Arial, sans-serif;
+		}
+
+		.container {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			background-color: #ffffff;
+			padding: 10px 20px;
+			box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+		}
+
+		.logo {
+			height: 50px;
+			width: 150px;
+		}
+
+		.search-bar {
+			flex: 1;
+			margin: 0 20px;
+			position: relative;
+		}
+
+		.search-bar input {
+			width: 100%;
+			padding: 10px 40px 10px 40px;
+			border: 1px solid #ccc;
+			font-size: 14px;
+			outline: none;
+		}
+
+		.search-bar::before {
+			content: "🔍";
+			position: absolute;
+			left: 15px;
+			top: 50%;
+			transform: translateY(-50%);
+			font-size: 18px;
+			color: #aaa;
+		}
+
+		select {
+			padding: 8px;
+			
+			font-size: 14px;
+		}
+
+		.signin-btn {
+			background-color: red;
+			color: white;
+			border: none;
+			
+			padding: 10px 20px;
+			cursor: pointer;
+			font-weight: bold;
+		}
+		.navbar
+		{
+			word-spacing: 8px;
+			text-indent: 100px;
+		}
+		.h3{
+			padding: 1px;
+		}
+		.parent{
+			display: flex;
+			gap: 10px;
+		}
+		.child 
+		{
+		  font-weight: bold;
+		  display: flex;
+		  flex-direction: column;
+		  align-items: center;
+		  gap: 1px;
+		}
+	
+	</style>
+</head>
+<body>
+
+<div class="container">
+	<img src="bookmy.png" alt="BookMyShow Logo" class="logo">
+
+	<div class="search-bar">
+		<input type="text" placeholder="Search for Movies, Events, Plays, Sports and Activities">
+	</div>
+
+	<select>
+		<option value="">None</option>
+		<option value="Mumbai">Mumbai</option>
+		<option value="Bengaluru">Bengaluru</option>
+		<option value="Delhi-NCR">Delhi</option>
+		<option value="Hyderabad">Hyderabad</option>
+		<option value="Chennai">Chennai</option>
+	</select>
+
+	<button class="signin-btn">Sign In</button>
+</div>
+<nav class="navbar">
+<div>
+	<a href="#">Movies</a>
+	<a href="#">Stream</a>
+	<a href="#">Events</a>
+	<a href="#">Plays</a>
+	<a href="#">Sports</a>
+	<a href="#">Activities</a>
+	<a href="#">ListYourShow</a>
+	<a href="#">Corporates</a>
+	<a href="#">Offers</a>
+	</div>
+</nav>
+<h3>Recommended Movies</h3>
+<div class="parent">
+
+  <div class="child">
+    <img src="https://images.plex.tv/photo?size=large-1280&scale=1&url=https:%2F%2Fmetadata-static.plex.tv%2F5%2Fgracenote%2F59d3379f765dc8311a765430f9a21efd.jpg" height="300" width="300">
+    <h3>AMARAN</h3>
+    <p>Action/Adventure/Romance/Army</p>
+  </div>
+
+  <div class="child">
+    <img src="https://papers.co/wallpaper/papers.co-bi63-avengers-poster-hero-endgame-marvel-film-poster-art-36-3840x2400-4k-wallpaper.jpg" height="300" width="300">
+    <h3>AVENGERS</h3>
+    <p>Action/Adventure/Fiction/Thriller</p>
+  </div>
+
+  <div class="child">
+    <img src="https://m.media-amazon.com/images/I/81qv3rCbPwL.jpg" height="300" width="300">
+    <h3>STRANGER THINGS</h3>
+    <p>Horror/Thriller/Adventures/Fiction</p>
+  </div>
+
+  <div class="child">
+    <img src="https://i.pinimg.com/736x/5a/8b/c2/5a8bc2c2c7159237b25521ec126246a4.jpg" height="300" width="300">
+    <h3>SQUAD GAMES</h3>
+    <p>Games/Thriller/Adventures/Fiction</p>
+  </div>
+
+  <div class="child">
+    <img src="https://images.squarespace-cdn.com/content/v1/59232e19579fb3fa44a693c2/1589212826160-UM9PEPGOS3OJPR0FJ81X/SKOyqL1qFLIhbK6ho2lB-696x975.jpg" height="300" width="300">
+    <h3>MONEY HEIST</h3>
+    <p>Robbery/Thriller/Adventures/Fiction</p>
+  </div>
+
+</div>
+
+</body>
+</html>
+
+

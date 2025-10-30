@@ -1,0 +1,169 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+  <title>Signup Page</title>
+  <style type="text/css">
+    .container {
+      width: 400px;
+      box-shadow: 0px 0px 10px hotpink;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      margin: 150px auto;
+     
+    }
+
+    header, footer {
+      width: 100%;
+      padding: 20px;
+      background-color: pink;
+      text-align: center;
+      color: white;
+    }
+
+    button {
+      height: 30px;
+      width: 100px;
+      background-color: rosybrown;
+      color: white;
+      border-radius: 10px;
+    }
+ input{
+      border-top: none;
+      border-left: none;
+      border-right: none;
+      outline: none;
+      margin: 5px;
+    }
+
+  textarea{
+    margin: 5px;
+  }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Signup Page</h1>
+  </header>
+
+  <main>
+    <div class="container">
+      <form>
+
+        <label>First Name:</label>
+        <input type="text" name="first_name" placeholder="Enter first name"><br><br>
+
+        <label>Last Name:</label>
+        <input type="text" name="last_name" placeholder="Enter last name"><br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter email"><br><br>
+
+        <label>Mobile Number:</label>
+        <input type="number" name="mobile_number" placeholder="Enter mobile number"><br><br>
+        <label>Date of Birth:</label>
+        <input type="date" name="dob"><br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Female<br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" cols="40" rows="5"></textarea><br><br>
+
+        <label>Pincode:</label>
+        <input type="text" name="pincode"><br><br>
+
+        <label>State:</label>
+        <select name="state">
+          <option></option>
+            <OPTION VALUE="Andhra Pradesh">Andhra Pradesh</OPTION> 
+            <OPTION VALUE="Arunachal Pradesh">Arunachal Pradesh</OPTION>
+            <OPTION VALUE="Assam">Assam</OPTION>
+            <OPTION VALUE="Bihar">  Bihar</OPTION>
+            <OPTION VALUE="Chhattisgarh">Chhattisgarh</OPTION>
+            <OPTION VALUE="Goa">Goa</OPTION>
+            <OPTION VALUE="Gujarat">Gujarat</OPTION>
+            <OPTION VALUE="Haryana">Haryana</OPTION>
+            <OPTION VALUE="Himachal Pradesh">Himachal Pradesh</OPTION>
+            <OPTION VALUE="Jharkhand">Jharkhand</OPTION>
+            <OPTION VALUE="Karnataka">Karnataka</OPTION>
+            <OPTION VALUE="Kerala">Kerala</OPTION>
+            <OPTION VALUE="Madhya Pradesh">Madhya Pradesh</OPTION>
+            <OPTION VALUE="Maharashtra">Maharashtra</OPTION>
+            <OPTION VALUE="Manipur">Manipur</OPTION>
+            <OPTION VALUE="Meghalaya">Meghalaya</OPTION>
+            <OPTION VALUE="Mizoram">Mizoram</OPTION>
+            <OPTION VALUE="Nagaland">Nagaland</OPTION>
+            <OPTION VALUE="Odisha">Odisha</OPTION>
+            <OPTION VALUE="Punjab">Punjab</OPTION>
+ <OPTION VALUE="Rajasthan">Rajasthan</OPTION>
+            <OPTION VALUE="Sikkim">Sikkim</OPTION>
+            <OPTION VALUE="Tamil Nadu">Tamil Nadu</OPTION>
+            <OPTION VALUE="Telangana">Telangana</OPTION>
+            <OPTION VALUE="Tripura">Tripura</OPTION>
+            <OPTION VALUE="Uttar Pradesh">Uttar Pradesh</OPTION>
+            <OPTION VALUE="Uttarakhand">Uttarakhand</OPTION>
+            <OPTION VALUE="West Bengal">West Bengal</OPTION>
+            <OPTION VALUE="Delhi">Delhi</OPTION>
+            <OPTION VALUE="Jammu and Kashmir">Jammu and Kashmir </OPTION>
+
+          
+          
+        </select><br><br>
+
+        <label>City:</label>
+        <select name="city">
+          <option></option>
+         <OPTION VALUE="Bengaluru">Bengaluru </OPTION>
+          <OPTION VALUE="Chennai">Chennai</OPTION>
+          <OPTION VALUE="Mumbai">Mumbai </OPTION>
+          <OPTION VALUE="Hyderabad">Hyderabad </OPTION>
+          <OPTION VALUE="Pune">Pune</OPTION>
+          <OPTION VALUE="Kochi">Kochi</OPTION>
+          <OPTION VALUE="Mysore">Mysore</OPTION>
+          <OPTION VALUE="Ahmedabad">Ahmedabad </OPTION>
+          <OPTION VALUE="Kolkata">Kolkata </OPTION>
+          <OPTION VALUE="Satara">Satara</OPTION>
+          <OPTION VALUE="Nagpur">Nagpur</OPTION>
+          <OPTION VALUE="Bidar">Bidar</OPTION>
+          <OPTION VALUE="Gulbarga">Gulbarga</OPTION>
+          <OPTION VALUE="Belgavi">Belagavi </OPTION>
+          <OPTION VALUE="Raichur">Raichur</OPTION>
+          <OPTION VALUE="Vijayapur">Vijayapur</OPTION>
+          <OPTION VALUE="Vizag">Vizag</OPTION>
+          <OPTION VALUE="Vijayawada">Vijayawada </OPTION>
+          <OPTION VALUE="Ballari">Ballari</OPTION>
+          <OPTION VALUE="Chittradurga">Chittradurga</OPTION>
+          <OPTION VALUE="Davengere">Davengere</OPTION>
+          <OPTION VALUE="Tumkuru">Tumkuru</OPTION>
+          <OPTION VALUE="Sira">Sira </OPTION>
+          <OPTION VALUE="Haveri">Haveri</OPTION>
+          <OPTION VALUE="Kurnool">Kurnool</OPTION>
+          <OPTION VALUE="Mangalore">Mangalore </OPTION>
+          <OPTION VALUE="Madikeri">Madikeri</OPTION>
+          <OPTION VALUE="Kodagu">Kodagu</OPTION>
+
+        </select><br><br>
+
+        <label>Upload Image:</label>
+        <input type="file" name="profile_image"><br><br>
+
+        <input type="checkbox" name="terms"> I accept the Terms and Conditions<br><br>
+
+        <button type="submit">Signup</button>
+
+        <p>Already have an account?
+          <a href="file:///C:/Users/Admin/Desktop/CSS/password.html" target="_blank" title="click here">Click here</a> to login
+        </p>
+
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <h1>@Copy Rights 2025 </h1>
+  </footer>
+</body>
+</html>

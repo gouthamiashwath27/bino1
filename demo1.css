@@ -1,0 +1,9 @@
+h1{
+	color: red;
+	text-align: center;
+	border: 5px solid green;
+}
+p{
+	color: blue;
+	background: red;
+}
